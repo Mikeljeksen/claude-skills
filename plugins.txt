@@ -1,0 +1,16 @@
+# Plugins and mods from public marketplaces, installed as is with `claude plugin`.
+# Mods are plugins whose hooks run inside Claude Code (they change the interface).
+#
+# name                   repo                                 marketplace          kind
+
+# Nate Herk — https://github.com/nateherkai/claude-code-mods
+cache-keeper             nateherkai/claude-code-mods          nateherk-mods        mod
+
+# Eric Cologni — https://github.com/augiefra/claude-mods
+token-weather-usage      augiefra/claude-mods                 augiefra-mods        mod
+
+# Anthropic — https://github.com/anthropics/claude-plugins-official
+claude-security          anthropics/claude-plugins-official   claude-plugins-official   plugin
+
+# Every App — https://github.com/every-app/open-seo
+openseo                  every-app/open-seo                   openseo              plugin

@@ -1,0 +1,54 @@
+# Skills from other people's public GitHub repos.
+# Nothing is copied into this repo: install.sh fetches the latest version from the original repo.
+#
+# name                             repo                       path inside that repo
+
+# Emil Kowalski — https://github.com/emilkowalski/skills
+find-animation-opportunities       emilkowalski/skills        skills/find-animation-opportunities
+improve-animations                 emilkowalski/skills        skills/improve-animations
+review-animations                  emilkowalski/skills        skills/review-animations
+prototype                          emilkowalski/skills        skills/prototype
+emil-design-eng                    emilkowalski/skills        skills/emil-design-eng
+animate                            emilkowalski/skills        skills/animate
+animation-performance              emilkowalski/skills        skills/animation-performance
+apple-design                       emilkowalski/skills        skills/apple-design
+mobile-native                      emilkowalski/skills        skills/mobile-native
+break-ui                           emilkowalski/skills        skills/break-ui
+choreograph                        emilkowalski/skills        skills/choreograph
+gestures                           emilkowalski/skills        skills/gestures
+remove-animations                  emilkowalski/skills        skills/remove-animations
+
+# Jakub Krehel — https://github.com/jakubkrehel/skills
+afk                                jakubkrehel/skills         skills/afk
+better-accessibility               jakubkrehel/skills         skills/better-accessibility
+better-colors                      jakubkrehel/skills         skills/better-colors
+better-interface                   jakubkrehel/skills         skills/better-interface
+better-layout                      jakubkrehel/skills         skills/better-layout
+better-typography                  jakubkrehel/skills         skills/better-typography
+better-ui                          jakubkrehel/skills         skills/better-ui
+better-writing                     jakubkrehel/skills         skills/better-writing
+build-design                       jakubkrehel/skills         skills/build-design
+explain-interface                  jakubkrehel/skills         skills/explain-interface
+interface-review                   jakubkrehel/skills         skills/interface-review
+state-machine                      jakubkrehel/skills         skills/state-machine
+
+# HyperFrames (HeyGen) — https://github.com/heygen-com/hyperframes
+hyperframes                        heygen-com/hyperframes     skills/hyperframes
+hyperframes-cli                    heygen-com/hyperframes     skills/hyperframes-cli
+hyperframes-registry               heygen-com/hyperframes     skills/hyperframes-registry
+slideshow                          heygen-com/hyperframes     skills/slideshow
+remotion-to-hyperframes            heygen-com/hyperframes     skills/remotion-to-hyperframes
+figma                              heygen-com/hyperframes     skills/figma
+media-use                          heygen-com/hyperframes     skills/media-use
+reverse-any-video                  heygen-com/hyperframes     skills/reverse-any-video
+style-sampling                     heygen-com/hyperframes     skills/style-sampling
+
+# Nate Herk — https://github.com/nateherkai/scroll-craft
+scroll-craft                       nateherkai/scroll-craft    plugins/nateherk-design/skills/scroll-craft
+
+# Microsoft — https://github.com/microsoft/playwright-cli (install.sh also installs the CLI)
+playwright-cli                     microsoft/playwright-cli   skills/playwright-cli
+
+# Supabase — https://github.com/supabase/agent-skills
+supabase                           supabase/agent-skills      skills/supabase
+supabase-postgres-best-practices   supabase/agent-skills      skills/supabase-postgres-best-practices
